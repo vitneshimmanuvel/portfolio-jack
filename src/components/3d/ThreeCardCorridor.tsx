@@ -28,7 +28,7 @@ interface CorridorCardData {
 
 // 6 Cards precisely sequenced along the Z-axis corridor from z = -10 down to z = -45
 const CORRIDOR_CARDS: CorridorCardData[] = [
-  // 0. Left: Settlo HR Management Platform
+  // 0. Left: HR Management Portal
   {
     id: 'l1',
     index: 0,
@@ -43,7 +43,7 @@ const CORRIDOR_CARDS: CorridorCardData[] = [
     tags: PROJECTS[0].tags,
     icon: <Sparkles className="w-4 h-4 text-[#ff2a5f]" />,
   },
-  // 1. Right: PropertyDocks
+  // 1. Right: Real Estate Platform
   {
     id: 'r1',
     index: 1,
@@ -59,7 +59,7 @@ const CORRIDOR_CARDS: CorridorCardData[] = [
     icon: <Layers className="w-4 h-4 text-[#e11d48]" />,
     liveUrl: PROJECTS[1].liveUrl,
   },
-  // 2. Left: Settlo Tech Experience
+  // 2. Left: Software Developer Experience
   {
     id: 'l2',
     index: 2,
@@ -92,13 +92,13 @@ const CORRIDOR_CARDS: CorridorCardData[] = [
     tags: ['React.js', 'Node.js', 'Flutter', 'PostgreSQL', 'AWS', 'AI APIs'],
     icon: <Code2 className="w-4 h-4 text-[#ff758f]" />,
   },
-  // 4. Left: Liblist / U-Turn AWS
+  // 4. Left: Repo & Docs Management System
   {
     id: 'l3',
     index: 4,
     side: 'left',
     worldZ: -38.0,
-    badge: 'DOCUMENT & CLOUD',
+    badge: 'DOCUMENT & REPOSITORY',
     badgeColor: '#ff2a5f',
     title: PROJECTS[2].title,
     subtitle: PROJECTS[2].domain,

@@ -45,29 +45,29 @@ const CORRIDOR_CARDS: CorridorCardData[] = [
     baseZ: -1100,
     badge: 'NEXT-GEN WEBSITES & PLATFORMS',
     title: 'Astounding Business Platforms',
-    subtitle: 'PropertyDocks • Settlo HR • Liblist • Home Interiors 3D',
+    subtitle: 'Real Estate • HR Portal • Repo & Docs • Home Interiors 3D',
     organization: 'Crafting next-generation business websites & multi-domain platforms built to elite modern standards.',
     highlights: [
-      'PropertyDocks (zero-brokerage real estate), Settlo HR Platform & Liblist document collaboration suite',
+      'Zero-brokerage Real Estate Platform, HR Management Portal & Repo & Docs Management System',
       'Home Interiors 3D Studio visualization with image-based selection & real-time color customization',
     ],
-    tags: ['PropertyDocks', 'Settlo HR', 'Liblist', '3D Studio', 'Next-Gen Web'],
+    tags: ['Real Estate', 'HR Portal', 'Repo & Docs', '3D Studio', 'Next-Gen Web'],
   },
-  // 3. Left (Opposite Next): Business Technical Automation & Cloud Backends
+  // 3. Left (Opposite Next): Business Technical Automation & Mobility Apps
   {
     id: 'card-3',
     index: 2,
     side: 'left',
     baseZ: -1780,
-    badge: 'TECHNICAL AUTOMATION & CLOUD',
+    badge: 'TECHNICAL AUTOMATION & MOBILE',
     title: 'Capture Your Business Automation',
-    subtitle: 'U-Turn AWS • Thambi Oru Tea CRM • Donmar Food',
-    organization: 'Transforming manual business operations into automated cloud services, CRM workflows & mobile apps.',
+    subtitle: 'Taxi Booking App • Cloud Services • Role-Based Workflows',
+    organization: 'Transforming manual business operations into automated cloud backends, booking apps & smart workflows.',
     highlights: [
-      'Serverless cloud services powered by Node.js, AWS Lambda, DynamoDB, Amazon S3, Amazon SNS & Firebase',
-      'Cross-platform Flutter mobile CRM applications, multi-role RBAC access & automated workflows',
+      'Taxi Booking App with real-time ride dispatch, passenger booking flows & cross-platform Flutter UI',
+      'Cloud backends powered by Node.js, AWS, Firebase, multi-role RBAC access & automated APIs',
     ],
-    tags: ['AWS Lambda', 'DynamoDB & S3', 'Flutter CRM', 'RBAC Auth', 'Automation'],
+    tags: ['Taxi Booking App', 'Flutter Mobile', 'AWS & Firebase', 'RBAC Auth', 'Automation'],
   },
   // 4. Right (Opposite Next): Education, Capabilities & Engineering Process
   {

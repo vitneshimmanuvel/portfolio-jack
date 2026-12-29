@@ -44,13 +44,13 @@ export const PERSONAL_INFO = {
   summary:
     "I'm Vitnesh Immanuvel, a Full-Stack Software Developer with ~1.5 years of experience building modern web applications, backend APIs, Flutter mobile apps, and AI-powered business solutions—taking products from business requirements and workflows through database design to cloud deployment.",
   summaryDetail:
-    'Contributed across real-world domains including HR management, real estate, document collaboration, food & beverage CRM, cloud serverless systems, and 3D interior visualization—pairing reliable full-stack engineering with next-generation websites and workflow automation.',
+    'Contributed across real-world domains including HR management, real estate platforms, repository & document management, taxi booking & mobility apps, and 3D interior visualization—pairing reliable full-stack engineering with next-generation websites and workflow automation.',
 };
 
 export const STATS = [
   { label: 'Experience', value: '1.5+ Yrs' },
-  { label: 'Featured Projects', value: '7+' },
-  { label: 'Industry Domains', value: '6+' },
+  { label: 'Featured Projects', value: '5+' },
+  { label: 'Industry Domains', value: '5+' },
   { label: 'Core Focus', value: 'Web • Mobile • AI' },
 ];
 
@@ -180,10 +180,10 @@ export const EXPERIENCES: Experience[] = [
 
 export const PROJECTS: Project[] = [
   {
-    title: 'Settlo HR Management Platform',
+    title: 'HR Management Portal',
     domain: 'Human Resources / Business Management',
     description:
-      'A web-based HR management platform designed to organize employee information, company operations, HR policies, and multi-role administrative workflows.',
+      'A web-based HR management portal designed to organize employee information, company operations, HR policies, and multi-role administrative workflows.',
     highlights: [
       'Employee & company/organization management modules',
       'Multiple user roles, access control & HR policy management',
@@ -193,26 +193,25 @@ export const PROJECTS: Project[] = [
     tags: ['React.js', 'JavaScript', 'Node.js', 'Express.js', 'PostgreSQL'],
   },
   {
-    title: 'PropertyDocks',
+    title: 'Real Estate Platform',
     domain: 'Real Estate / Property Technology',
     description:
-      'A property-focused digital platform designed to simplify property discovery and connect users with property opportunities through a zero-brokerage approach.',
+      'A property-focused digital platform designed to simplify property discovery and connect users with real estate opportunities through a zero-brokerage approach.',
     highlights: [
       'Property listing, discovery & property information management',
       'Responsive user-facing web interfaces and structured application workflows',
       'Full backend API integration and production deployment on Vercel',
     ],
-    contribution: 'Application development and implementation of property-related features.',
+    contribution: 'Application development and implementation of property discovery and management features.',
     tags: ['JavaScript', 'React.js', 'Backend APIs', 'Vercel'],
-    liveUrl: 'https://propertydocks.com',
   },
   {
-    title: 'Liblist',
-    domain: 'Document Management / Productivity',
+    title: 'Repo & Docs Management System',
+    domain: 'Document & Repository Management',
     description:
-      'A document-focused productivity application designed around structured document management, notes, annotations, and collaboration workflows.',
+      'A repository and document management system designed around structured file organization, notes, annotations, and team collaboration workflows.',
     highlights: [
-      'Document management, notes & annotations workflows',
+      'Repository & document management, notes & annotations workflows',
       'Seamless frontend and backend data synchronization',
       'Scalable application data management deployed on Vercel',
     ],
@@ -220,43 +219,17 @@ export const PROJECTS: Project[] = [
     tags: ['React.js', 'Node.js', 'Express.js', 'Database Integration', 'Vercel'],
   },
   {
-    title: 'Donmar Food',
-    domain: 'Food & Beverage / Business Operations',
+    title: 'Taxi Booking App',
+    domain: 'Mobility / Mobile Application & Cloud Services',
     description:
-      'A business-oriented digital solution built to support food and beverage product operations and streamlined information workflows.',
+      'A mobile taxi booking application and dispatch platform built to streamline ride requests, driver workflows, trip tracking, and backend cloud operations.',
     highlights: [
-      'Business-focused digital operations & product information management',
-      'Application and service integrations for operational process support',
-      'Reliable technical workflow implementation tailored to domain needs',
+      'Cross-platform mobile booking experience for ride requests & trip workflows',
+      'Real-time dispatch, driver allocation & booking management APIs',
+      'End-to-end authentication, notifications & production deployment',
     ],
-    contribution: 'Software development and technical implementation.',
-    tags: ['Business Workflows', 'Product Management', 'Service Integrations'],
-  },
-  {
-    title: 'U-Turn Application',
-    domain: 'Business Application / Cloud-Based Services',
-    description:
-      'A cloud-connected business application leveraging serverless backend services, scalable NoSQL storage, and AWS cloud event integrations.',
-    highlights: [
-      'Backend services built with Node.js and AWS Lambda runtime',
-      'NoSQL data storage and object media handling with DynamoDB and Amazon S3',
-      'Automated event messaging and notifications using Amazon SNS',
-    ],
-    contribution: 'Backend development and integration of cloud-based services.',
-    tags: ['Node.js', 'AWS Lambda', 'DynamoDB', 'Amazon S3', 'Amazon SNS'],
-  },
-  {
-    title: 'Thambi Oru Tea',
-    domain: 'Food & Beverage / Mobile Application',
-    description:
-      'A dedicated mobile application and CRM solution engineered to support food & beverage operations and customer relationship workflows.',
-    highlights: [
-      'Cross-platform mobile application development',
-      'Integrated CRM workflows and backend API synchronization',
-      'End-to-end application testing and production deployment',
-    ],
-    contribution: 'Application development and deployment.',
-    tags: ['Flutter', 'CRM Workflows', 'Backend Integration', 'Deployment'],
+    contribution: 'Application development, API integration, and production deployment.',
+    tags: ['Flutter', 'Node.js', 'REST APIs', 'Firebase', 'Real-Time Workflows'],
   },
   {
     title: 'Home Interiors / 3D Studio',
